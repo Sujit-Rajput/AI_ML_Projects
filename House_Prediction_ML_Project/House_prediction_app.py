@@ -1,3 +1,13 @@
+import os
+import sys
+
+# Get the exact folder where House_prediction_app.py is located
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# Allow importing custom_transformers.py from this same folder
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+
 import joblib
 import numpy as np
 import pandas as pd
@@ -148,8 +158,11 @@ st.markdown(
 
 @st.cache_resource
 def load_artifacts():
-    model = joblib.load("house_price_model.pkl")
-    meta = joblib.load("streamlit_defaults.pkl")
+    model_path = os.path.join(BASE_DIR, "house_price_model.pkl")
+    meta_path = os.path.join(BASE_DIR, "streamlit_defaults.pkl")
+    
+    model = joblib.load(model_path)
+    meta = joblib.load(meta_path)
     return model, meta
 
 model, meta = load_artifacts()
