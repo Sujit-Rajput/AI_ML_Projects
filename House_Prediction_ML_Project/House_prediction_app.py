@@ -108,8 +108,10 @@ st.markdown(
         color: #7DD3FC !important;
         border-color: #334155 !important;
     }
-        /* Style st.success & st.info alert containers for dark mode */
-    [data-testid="stAlert"] {
+    /* Style st.success & st.info alert containers & inner divs for dark mode */
+    [data-testid="stAlert"],
+    [data-testid="stAlert"] > div,
+    [data-testid="stAlertContainer"] {
         background-color: #1E222D !important;
         border: 1px solid #334155 !important;
         border-radius: 8px !important;
@@ -119,6 +121,11 @@ st.markdown(
         color: #F8FAFC !important;
         font-size: 1rem !important;
     }
+    [data-testid="stAlert"] h3,
+    [data-testid="stAlert"] h3 strong {
+        color: #34D399 !important;
+    }
+
     /* Force slider min/max tick numbers to stay permanently visible */
     [data-testid="stSlider"] div {
         color: #CBD5E1 !important;
