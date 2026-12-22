@@ -1,5 +1,9 @@
 # 🏠 House Price Prediction — End-to-End ML Pipeline & Streamlit App
 
+[![Open in Streamlit](https://streamlit.io)](https://streamlit.app)
+
+🔗 **Live Demo:** [Launch House Price Prediction App](https://sujit-house-prediction.streamlit.app/)
+
 An end-to-end, leakage-free machine learning regression project predicting residential property sale prices (`SalePrice`) on the Ames Housing dataset (`1,460` homes, `80` features), deployed as an interactive **Streamlit** web application.
 
 ---
@@ -42,8 +46,8 @@ Sixteen baseline, hyperparameter-tuned (`RandomizedSearchCV`), and ensemble mode
 
 ### 🚀 How to Run Locally
 ```bash
-git clone <your-repo-url>
-cd House_Prediction_ML_Project
+git clone https://github.com
+cd AI_ML_Projects/House_Prediction_ML_Project
 pip install -r requirements.txt
 streamlit run House_prediction_app.py
 ```
