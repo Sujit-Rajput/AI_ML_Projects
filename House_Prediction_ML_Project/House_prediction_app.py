@@ -108,22 +108,31 @@ st.markdown(
         color: #7DD3FC !important;
         border-color: #334155 !important;
     }
-    /* Style st.success & st.info alert containers & inner divs for dark mode */
-    [data-testid="stAlert"],
-    [data-testid="stAlert"] > div,
-    [data-testid="stAlertContainer"] {
-        background-color: #1E222D !important;
-        border: 1px solid #334155 !important;
+    /* Top box (st.success -> contains h3): Deep Dark Emerald tint */
+    [data-testid="stAlert"]:has(h3),
+    [data-testid="stAlert"]:has(h3) > div,
+    [data-testid="stAlert"]:has(h3) [data-testid="stAlertContainer"] {
+        background-color: #06281E !important;
+        border: 1px solid #10B981 !important;
         border-radius: 8px !important;
-    }
-    [data-testid="stAlert"] p,
-    [data-testid="stAlert"] strong {
-        color: #F8FAFC !important;
-        font-size: 1rem !important;
     }
     [data-testid="stAlert"] h3,
     [data-testid="stAlert"] h3 strong {
         color: #34D399 !important;
+    }
+
+    /* Bottom box (st.info -> no h3): Deep Dark Sky-Blue tint */
+    [data-testid="stAlert"]:not(:has(h3)),
+    [data-testid="stAlert"]:not(:has(h3)) > div,
+    [data-testid="stAlert"]:not(:has(h3)) [data-testid="stAlertContainer"] {
+        background-color: #0F2338 !important;
+        border: 1px solid #38BDF8 !important;
+        border-radius: 8px !important;
+    }
+    [data-testid="stAlert"] p,
+    [data-testid="stAlert"] strong {
+        color: #E0F2FE !important;
+        font-size: 1rem !important;
     }
 
     /* Force slider min/max tick numbers to stay permanently visible */
