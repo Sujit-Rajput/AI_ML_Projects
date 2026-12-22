@@ -1,8 +1,6 @@
 # 🏠 House Price Prediction — End-to-End ML Pipeline & Streamlit App
 
-[![Open in Streamlit](https://streamlit.io)](https://streamlit.app)
-
-🔗 **Live Demo:** [Launch House Price Prediction App](https://sujit-house-prediction.streamlit.app/)
+### 🚀 [Launch Live House Price Prediction Streamlit App →](https://sujit-house-prediction.streamlit.app/)
 
 An end-to-end, leakage-free machine learning regression project predicting residential property sale prices (`SalePrice`) on the Ames Housing dataset (`1,460` homes, `80` features), deployed as an interactive **Streamlit** web application.
 
