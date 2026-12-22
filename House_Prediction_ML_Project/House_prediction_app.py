@@ -108,9 +108,15 @@ st.markdown(
         color: #7DD3FC !important;
         border-color: #334155 !important;
     }
-    /* Make st.info / st.success alert text bright and legible on dark background */
-    [data-testid="stAlert"] p {
-        color: #F1F5F9 !important;
+        /* Style st.success & st.info alert containers for dark mode */
+    [data-testid="stAlert"] {
+        background-color: #1E222D !important;
+        border: 1px solid #334155 !important;
+        border-radius: 8px !important;
+    }
+    [data-testid="stAlert"] p,
+    [data-testid="stAlert"] strong {
+        color: #F8FAFC !important;
         font-size: 1rem !important;
     }
     /* Force slider min/max tick numbers to stay permanently visible */
