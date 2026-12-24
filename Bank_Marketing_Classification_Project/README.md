@@ -1,9 +1,7 @@
 # 🏦 Bank Marketing Term Deposit Classification & Lead Scoring App
 
-[![Streamlit App](https://streamlit.io)](https://streamlit.app)
-![Python](https://shields.io)
-![Scikit-Learn](https://shields.io)
-![LightGBM](https://shields.io)
+**Tech Stack:** `Python 3.11+` • `Scikit-Learn` • `LightGBM` • `XGBoost` • `Streamlit`  
+👉 **Live Interactive App:** [Launch Term Deposit Subscription Predictor](https://streamlit.app)
 
 An end-to-end machine learning classification pipeline and interactive **Streamlit web application** that predicts whether a bank client will subscribe to a term deposit (`yes` / `no`) **prior to placing a marketing call**—enabling call centers to prioritize high-propensity leads and reduce wasted outreach by **87.5%**.
 
@@ -18,25 +16,26 @@ An end-to-end machine learning classification pipeline and interactive **Streaml
 
 ---
 
-## 📂 Repository Structure
+## 📂 Project Structure
 
 ```text
-Bank_Marketing_Classification_Project/
+ai_ml_projects/
 ├── .streamlit/
-│   └── config.toml                                 # Dark glassmorphic UI theme configuration
-├── Bank_marketing_EDA_on_raw_data.ipynb            # Univariate, bivariate & correlation analysis
-├── Bank_marketing_Data_Cleaning_and_Modeling.ipynb # Leak-free pipeline, CV tuning & error analysis
-├── Dynamic_feature_scaler.py                       # Adaptive scaler for linear/distance benchmarks
-├── Term_Deposit_Subscription_Predictor_app.py      # Production Streamlit lead-scoring web app
-├── champion_lgbm_term_deposit_pipeline.joblib      # Serialized end-to-end champion pipeline
-├── bank-marketing-dataset-full.csv                 # Raw UCI Bank Marketing dataset (41,188 rows)
-├── Project_Summary.ipynb                           # Formatted project report notebook
-├── Project_Summary.pdf                             # Exported PDF report
-├── figure_1_eda_summary.png                        # Target imbalance & correlation heatmap
-├── figure_2_bivariate_drivers.png                  # Key macroeconomic & channel drivers
-├── figure_3_champion_evaluation.png                # Confusion matrix, ROC, PR & feature importance
-├── requirements.txt                                # Production runtime dependencies
-└── README.md                                       # Project documentation
+│   └── config.toml                                     # Dark glassmorphic UI theme configuration
+└── Bank_Marketing_Classification_Project/
+    ├── Bank_marketing_EDA_on_raw_data.ipynb            # Univariate, bivariate & correlation analysis
+    ├── Bank_marketing_Data_Cleaning_and_Modeling.ipynb # Leak-free pipeline, CV tuning & error analysis
+    ├── Dynamic_feature_scaler.py                       # Adaptive scaler for linear/distance benchmarks
+    ├── Term_Deposit_Subscription_Predictor_app.py      # Production Streamlit lead-scoring web app
+    ├── champion_lgbm_term_deposit_pipeline.joblib      # Serialized end-to-end champion pipeline
+    ├── bank-marketing-dataset-full.csv                 # Raw UCI Bank Marketing dataset (41,188 rows)
+    ├── Project_Summary.ipynb                           # Formatted project report notebook
+    ├── Project_Summary.pdf                             # Exported PDF report
+    ├── figure_1_eda_summary.png                        # Target imbalance & correlation heatmap
+    ├── figure_2_bivariate_drivers.png                  # Key macroeconomic & channel drivers
+    ├── figure_3_champion_evaluation.png                # Confusion matrix, ROC, PR & feature importance
+    ├── requirements.txt                                # Production runtime dependencies
+    └── README.md                                       # Project documentation
 ```
 
 ---
@@ -78,8 +77,8 @@ Ten classifiers—including regularized gradient boosters, bagging ensembles, li
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com<your-username>/Bank_Marketing_Classification_Project.git
-   cd Bank_Marketing_Classification_Project
+   git clone https://github.com<your-username>/ai_ml_projects.git
+   cd ai_ml_projects/Bank_Marketing_Classification_Project
    ```
 
 2. **Install dependencies:**
