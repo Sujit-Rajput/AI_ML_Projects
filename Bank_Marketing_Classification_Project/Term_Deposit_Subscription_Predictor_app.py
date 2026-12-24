@@ -1,3 +1,4 @@
+from pathlib import Path
 import streamlit as st
 import pandas as pd
 import joblib
@@ -124,9 +125,11 @@ MARKET_PRESETS = {
     "High-Rate Peak (2008 — Low Conversion)": (4.857, 5191.0, 1.1, 93.994, -36.4),
 }
 
+MODEL_PATH = Path(__file__).parent / "champion_lgbm_term_deposit_pipeline.joblib"
+
 @st.cache_resource
 def load_pipeline():
-    return joblib.load("champion_lgbm_term_deposit_pipeline.joblib")
+    return joblib.load(MODEL_PATH)
 
 def build_feature_row(
     age: int,
