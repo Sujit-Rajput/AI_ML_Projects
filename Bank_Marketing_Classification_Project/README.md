@@ -1,7 +1,7 @@
 # 🏦 Bank Marketing Term Deposit Classification & Lead Scoring App
 
 **Tech Stack:** `Python 3.11+` • `Scikit-Learn` • `LightGBM` • `XGBoost` • `Streamlit`  
-👉 **Live Interactive App:** [Launch Term Deposit Subscription Predictor](https://streamlit.app)
+👉 **Live Interactive App:** [Launch Term Deposit Subscription Predictor](https://sujit-term-deposit-subscription-predictor.streamlit.app/)
 
 An end-to-end machine learning classification pipeline and interactive **Streamlit web application** that predicts whether a bank client will subscribe to a term deposit (`yes` / `no`) **prior to placing a marketing call**—enabling call centers to prioritize high-propensity leads and reduce wasted outreach by **87.5%**.
 
