@@ -1,7 +1,7 @@
 # 🛒 Wholesale Customer Segmentation & Persona Predictor
 
 **Tech Stack:** `Python 3.11+` • `Scikit-Learn` • `SciPy` • `Pandas` • `Seaborn` • `Streamlit`  
-👉 **Live Interactive App:** [Launch Wholesale Customer Segmentation Predictor](https://<your-app-url>.streamlit.app/)
+👉 **Live Interactive App:** [Launch Wholesale Customer Segmentation Predictor](https://wholesale-customers-clustering.streamlit.app/)
 
 An end-to-end unsupervised machine learning pipeline and interactive **Streamlit web application** that segments B2B wholesale clients into actionable customer personas based on annual product expenditure, sales channel, and geographic region—enabling commercial teams to tailor volume rebates, cold-chain logistics, and cross-selling campaigns.
 
