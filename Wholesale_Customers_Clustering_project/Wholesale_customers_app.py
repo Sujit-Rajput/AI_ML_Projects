@@ -239,5 +239,3 @@ styled_table = (
 )
 
 st.markdown(styled_table.to_html(), unsafe_allow_html=True)
-
-st.markdown(styled_table.to_html(), unsafe_allow_html=True)
